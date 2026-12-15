@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kain Kita – Pakaian harian, dibuat lokal</title>
 <meta name="claude:search" content="Contoh landing page toko pakaian fiktif bernama Kain Kita. Pengunjung memfilter produk berdasarkan kategori, memilih ukuran, lalu memesan lewat WhatsApp. Gaya berani dengan warna ungu tua dan merah tomat, cocok sebagai template toko fashion UMKM.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;800&family=Figtree:wght@400;500;600&display=swap">
 <style>
 :root{
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#F1EFFA; --surface:#FFFFFF; --ink:#1B1633; --muted:#5C5878; --line:#D6D2EA;
+  --bg:#F1EFFA; --surface:#FFFFFF; --ink:#1B1633; --muted:#454163; --line:#D6D2EA;
   --hot:#E8452C; --hot-ink:#FFFFFF; --band:#1B1633; --band-ink:#F1EFFA;
-  --display:"Syne","Arial Black",system-ui,sans-serif;
+  --display:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
 }
@@ -37,11 +37,11 @@ header{display:flex;justify-content:space-between;align-items:center;padding:18p
 .logo i{font-style:normal;color:var(--hot)}
 header a.link{color:var(--muted);text-decoration:none;font-weight:500}
 .hero{padding:40px 0 56px}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,9vw,6.4rem);line-height:.95;letter-spacing:-.04em;margin:0 0 24px;max-width:13ch}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 24px;max-width:15ch}
 .hero p{max-width:48ch;color:var(--muted);font-size:1.1rem;margin:0 0 28px}
 .btn{display:inline-block;border:0;cursor:pointer;font:600 1rem var(--body);padding:14px 26px;border-radius:10px;background:var(--hot);color:var(--hot-ink);text-decoration:none}
 .btn:hover{filter:brightness(1.07)}
-.band{background:var(--band);color:var(--band-ink);padding:14px 0;font-family:var(--display);font-weight:700;font-size:1.1rem;overflow:hidden}
+.band{background:var(--band);color:var(--band-ink);padding:14px 0;font-family:var(--display);font-weight:800;font-size:1rem;overflow:hidden}
 .band .wrap{display:flex;gap:28px;flex-wrap:wrap;justify-content:space-between}
 section{padding:56px 0}
 h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.03em;line-height:1.05;margin:0 0 20px}
@@ -50,12 +50,12 @@ h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem)
 .filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.swatch{aspect-ratio:4/5;display:flex;align-items:flex-end;padding:14px;font-family:var(--display);font-weight:800;font-size:2.4rem;letter-spacing:-.04em;color:rgba(255,255,255,.92)}
+.swatch{aspect-ratio:4/5;display:flex;align-items:flex-end;padding:14px;font-family:var(--body);font-weight:600;font-size:1rem;color:#fff}
 .card .body{padding:14px;display:flex;flex-direction:column;gap:10px;flex:1}
-.card h3{margin:0;font-size:1rem;font-weight:600}
+.card h3{margin:0;font-size:1.1rem;font-weight:700;line-height:1.3}
 .price{font-weight:600}
 .sizes{display:flex;gap:6px}
-.sizes button{flex:1;padding:7px 0;border-radius:8px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 .9rem var(--body);cursor:pointer}
+.sizes button{flex:1;padding:10px 0;border-radius:8px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 .95rem var(--body);cursor:pointer}
 .sizes button[aria-pressed="true"]{background:var(--hot);border-color:var(--hot);color:var(--hot-ink)}
 .card .btn{margin-top:auto;text-align:center;padding:11px;font-size:.95rem}
 .info{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -99,11 +99,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
   var P=[
     {n:"Kemeja Linen Polos",c:"Atasan",p:189000,k:"#3C4FB8"},
     {n:"Kaos Oversize Katun",c:"Atasan",p:99000,k:"#E8452C"},
-    {n:"Blus Kerut Lengan",c:"Atasan",p:149000,k:"#2F8F7A"},
+    {n:"Blus Kerut Lengan",c:"Atasan",p:149000,k:"#1F7A67"},
     {n:"Celana Kulot Crinkle",c:"Bawahan",p:159000,k:"#7B4FB8"},
     {n:"Rok Plisket Midi",c:"Bawahan",p:139000,k:"#C2417A"},
     {n:"Celana Chino Slim",c:"Bawahan",p:179000,k:"#8A6B2F"},
-    {n:"Cardigan Rajut Tipis",c:"Outer",p:219000,k:"#D1642B"},
+    {n:"Cardigan Rajut Tipis",c:"Outer",p:219000,k:"#B5501C"},
     {n:"Jaket Coach Ringan",c:"Outer",p:249000,k:"#27506B"}
   ];
   var cats=["Semua","Atasan","Bawahan","Outer"],cur="Semua";
@@ -128,7 +128,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
       if(cur!=="Semua"&&it.c!==cur)return;
       var el=document.createElement("article");el.className="card";
       el.innerHTML='<div class="swatch"></div><div class="body"><h3></h3><span class="price"></span><div class="sizes" role="group"></div><a class="btn" target="_blank" rel="noopener">Pesan</a></div>';
-      var sw=el.querySelector(".swatch");sw.style.background=it.k;sw.textContent=it.n.charAt(0);
+      var sw=el.querySelector(".swatch");sw.style.background=it.k;sw.textContent=it.c;
       el.querySelector("h3").textContent=it.n;
       el.querySelector(".price").textContent=rp(it.p);
       var a=el.querySelector("a");a.href=link(i);
