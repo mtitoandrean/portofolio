@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Satu Frame Studio – Fotografi acara dan potret</title>
+<meta name="claude:search" content="Contoh landing page jasa fotografi fiktif bernama Satu Frame Studio. Pengunjung melihat galeri, memilih paket foto, mengisi tanggal, lalu menghubungi lewat WhatsApp. Nuansa hijau sage dan tembaga, cocok sebagai template fotografer, wedding atau studio potret.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#E3EBE5; --surface:#F4F8F5; --ink:#14281F; --muted:#4D6257; --line:#BFD0C5;
+  --cu:#A85F1F; --cu-ink:#FFFFFF;
+  --display:"Young Serif",Georgia,"Times New Roman",serif;
+  --body:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1A14; --surface:#16261D; --ink:#E5EFE8; --muted:#9BB3A5; --line:#2A4234;
+    --cu:#E0975A; --cu-ink:#2A1503; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1A14; --surface:#16261D; --ink:#E5EFE8; --muted:#9BB3A5; --line:#2A4234;
+  --cu:#E0975A; --cu-ink:#2A1503; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
+:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:var(--display);font-size:22px;text-decoration:none;color:inherit}
+header a.link{color:var(--muted);text-decoration:none;margin-left:20px;font-weight:500}
+.hero{padding:48px 0 40px;text-align:center}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,7vw,5rem);line-height:1.05;letter-spacing:-.02em;margin:0 auto 20px;max-width:16ch}
+.hero p{max-width:50ch;margin:0 auto 28px;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 1rem var(--body);padding:14px 28px;border-radius:4px;background:var(--cu);color:var(--cu-ink);text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:110px;gap:10px;padding:16px 0 56px}
+.gallery figure{margin:0;border-radius:6px;position:relative;overflow:hidden}
+.gallery figcaption{position:absolute;left:10px;bottom:8px;color:#fff;font-size:.85rem;font-weight:500;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.g1{grid-column:span 3;grid-row:span 3;background:linear-gradient(160deg,#C98A4B,#6E3F1B)}
+.g2{grid-column:span 3;grid-row:span 2;background:linear-gradient(200deg,#7FA08B,#2E4D3C)}
+.g3{grid-column:span 2;grid-row:span 2;background:linear-gradient(140deg,#D9B99A,#8C6A52)}
+.g4{grid-column:span 1;grid-row:span 1;background:linear-gradient(140deg,#4F6F8F,#22344A)}
+.g5{grid-column:span 3;grid-row:span 1;background:linear-gradient(90deg,#B56B6B,#6B3A4A)}
+.g6{grid-column:span 1;grid-row:span 2;background:linear-gradient(180deg,#A3B58A,#566B3E)}
+.g7{grid-column:span 2;grid-row:span 1;background:linear-gradient(120deg,#E3C27A,#9C7324)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:54ch}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pack{background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:22px;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.pack[aria-pressed="true"]{border-color:var(--cu);box-shadow:0 0 0 1.5px var(--cu)}
+.pack h3{font-family:var(--display);font-weight:400;font-size:1.4rem;margin:0 0 4px}
+.pack .price{font-weight:600;color:var(--cu);display:block;margin-bottom:10px}
+.pack ul{margin:0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.book{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
+.book label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:.95rem}
+.book input{font:inherit;padding:11px 12px;border-radius:4px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:.92rem}
+@media (max-width:760px){
+  .packs{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:120px}
+  .gallery figure{grid-column:span 1!important;grid-row:span 1!important}
+  .g1{grid-column:span 2!important;grid-row:span 2!important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="logo" href="#atas">Satu Frame Studio</a><nav><a class="link" href="#galeri">Galeri</a><a class="link" href="#paket">Paket</a></nav></header>
+  <main id="atas">
+    <div class="hero">
+      <h1>Momen kecil, dibingkai dengan rapi.</h1>
+      <p>Fotografer untuk wisuda, pernikahan kecil, keluarga, dan produk usaha. Hasil natural, edit seperlunya, file dikirim dalam 7 hari.</p>
+      <a class="btn" href="#paket">Pilih paket foto</a>
+    </div>
+    <div class="gallery" id="galeri">
+      <figure class="g1"><figcaption>Pernikahan, taman kota</figcaption></figure>
+      <figure class="g2"><figcaption>Potret keluarga</figcaption></figure>
+      <figure class="g3"><figcaption>Wisuda</figcaption></figure>
+      <figure class="g4"><figcaption>Produk</figcaption></figure>
+      <figure class="g5"><figcaption>Acara ulang tahun</figcaption></figure>
+      <figure class="g6"><figcaption>Prewedding</figcaption></figure>
+      <figure class="g7"><figcaption>Kafe dan kuliner</figcaption></figure>
+    </div>
+    <section id="paket">
+      <h2>Paket dan pesan jadwal</h2>
+      <p class="sub">Pilih paket dan tanggal yang kamu inginkan. Kami cek ketersediaan lewat WhatsApp dan konfirmasi hari yang sama.</p>
+      <div class="packs" id="packs"></div>
+      <div class="book">
+        <label>Tanggal acara<input type="date" id="tgl"></label>
+        <label>Nama<input type="text" id="nama" placeholder="Nama kamu"></label>
+        <a class="btn" id="send" href="#paket" target="_blank" rel="noopener">Tanya ketersediaan</a>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Satu Frame Studio. Halaman contoh untuk portofolio, nama studio dan harga hanya fiktif. Foto di galeri diganti dengan karya asli.</footer>
+</div>
+<script>
+(function(){
+  var PHONE="6281234567890";
+  var P=[
+    {n:"Mini",p:750000,l:["1 jam sesi foto","15 foto hasil edit","1 lokasi"]},
+    {n:"Standar",p:1800000,l:["3 jam sesi foto","50 foto hasil edit","Album digital","2 lokasi"]},
+    {n:"Lengkap",p:3500000,l:["6 jam liputan acara","120 foto hasil edit","Album cetak 20 halaman","2 fotografer"]}
+  ];
+  var cur=1,rp=function(n){return "Rp"+n.toLocaleString("id-ID")};
+  var box=document.getElementById("packs");
+  P.forEach(function(it,i){
+    var b=document.createElement("button");b.type="button";b.className="pack";b.setAttribute("aria-pressed",i===cur);
+    b.innerHTML="<h3></h3><span class='price'></span><ul></ul>";
+    b.querySelector("h3").textContent=it.n;
+    b.querySelector(".price").textContent=rp(it.p);
+    it.l.forEach(function(t){var li=document.createElement("li");li.textContent=t;b.querySelector("ul").appendChild(li)});
+    b.onclick=function(){cur=i;[].forEach.call(box.children,function(x){x.setAttribute("aria-pressed",x===b)});upd()};
+    box.appendChild(b);
+  });
+  function upd(){
+    var t=document.getElementById("tgl").value,n=document.getElementById("nama").value;
+    var m="Halo Satu Frame Studio, saya "+(n||"(nama)")+" mau tanya paket "+P[cur].n+" ("+rp(P[cur].p)+") untuk tanggal "+(t||"(belum dipilih)")+". Apakah masih tersedia?";
+    document.getElementById("send").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(m);
+  }
+  document.getElementById("tgl").oninput=upd;
+  document.getElementById("nama").oninput=upd;
+  upd();
+})();
+</script>
+</body>
+</html>
