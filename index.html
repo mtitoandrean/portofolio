@@ -3,180 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kopi Pagi – Kafe kecil, kopi serius</title>
-<meta name="claude:search" content="Contoh landing page kafe fiktif bernama Kopi Pagi. Pengunjung memilih menu kopi dan makanan, lalu mengirim pesanan lewat WhatsApp. Tampilan bersih berwarna hijau teal dan kuning, cocok sebagai template website UMKM kafe atau warung kopi.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<title>Nama Kamu – Pembuat website untuk usaha kecil</title>
+<meta name="claude:search" content="Halaman portofolio seorang pembuat website freelance untuk UMKM. Berisi tiga contoh landing page (kafe, toko pakaian, jasa fotografi), daftar layanan, dan tombol WhatsApp untuk konsultasi. Tampilan bersih dengan aksen biru.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap">
 <style>
 :root{
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#EAF0F0; --surface:#FFFFFF; --ink:#16282C; --muted:#52666B;
-  --teal:#1D5C5F; --teal-ink:#FFFFFF; --sun:#F4B73F; --sun-ink:#2A1E00; --line:#C9D6D7;
-  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
-  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --bg:#EFF1F6; --surface:#FFFFFF; --ink:#121826; --muted:#586179; --line:#D3D8E4;
+  --blue:#2B4EFF; --blue-ink:#FFFFFF;
+  --font:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0F1C1E; --surface:#172A2D; --ink:#E8F0F0; --muted:#9DB2B5;
-    --teal:#4FB3B0; --teal-ink:#0B1A1B; --sun:#F4B73F; --sun-ink:#2A1E00; --line:#2B4144;
-    color-scheme:dark;
+    --bg:#10131C; --surface:#1A1F2E; --ink:#EAEEF8; --muted:#9AA3BA; --line:#2C3348;
+    --blue:#7C95FF; --blue-ink:#0A1033; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0F1C1E; --surface:#172A2D; --ink:#E8F0F0; --muted:#9DB2B5;
-  --teal:#4FB3B0; --teal-ink:#0B1A1B; --sun:#F4B73F; --sun-ink:#2A1E00; --line:#2B4144;
-  color-scheme:dark;
+  --bg:#10131C; --surface:#1A1F2E; --ink:#EAEEF8; --muted:#9AA3BA; --line:#2C3348;
+  --blue:#7C95FF; --blue-ink:#0A1033; color-scheme:dark;
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.logo{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none}
-.logo span{background:var(--sun);color:var(--sun-ink);padding:0 8px;border-radius:6px;margin-right:4px}
-nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500}
-nav a:hover{color:var(--ink)}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:48px 0 64px}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 20px}
-.hero p{max-width:46ch;color:var(--muted);margin:0 0 28px;font-size:1.1rem}
-.btn{display:inline-block;border:0;cursor:pointer;font:600 1rem var(--body);padding:14px 24px;border-radius:999px;background:var(--teal);color:var(--teal-ink);text-decoration:none}
-.btn.sun{background:var(--sun);color:var(--sun-ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;font-weight:800;letter-spacing:-.02em;font-size:1.15rem}
+.hero{padding:48px 0 56px}
+h1{font-weight:800;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.04em;margin:0 0 20px;max-width:15ch}
+.hero p{max-width:50ch;color:var(--muted);font-size:1.1rem;margin:0 0 28px}
+.btn{display:inline-block;font:600 1rem var(--font);padding:14px 26px;border-radius:12px;background:var(--blue);color:var(--blue-ink);text-decoration:none}
 .btn:hover{filter:brightness(1.08)}
-.cup{background:var(--teal);color:var(--teal-ink);border-radius:28px;padding:28px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
-.cup b{font-family:var(--display);font-size:2.2rem;line-height:1.05;letter-spacing:-.02em}
-.cup small{font-size:.95rem;opacity:.85}
-.cup .tag{align-self:flex-start;background:var(--sun);color:var(--sun-ink);font-weight:600;font-size:.9rem;padding:4px 12px;border-radius:999px}
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.025em;line-height:1.1;margin:0 0 8px}
+section{padding:52px 0;border-top:1px solid var(--line)}
+h2{font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 8px}
 .sub{color:var(--muted);margin:0 0 28px;max-width:52ch}
-.menu{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px}
-.item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.item h3{margin:0;font-size:1.05rem;font-weight:600}
-.item p{margin:0;color:var(--muted);font-size:.92rem}
-.item .price{font-weight:600;white-space:nowrap}
-.qty{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:1.2rem;cursor:pointer}
-.qty button:hover{border-color:var(--teal)}
-.qty output{min-width:1.5ch;text-align:center;font-weight:600}
-.cart{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--ink);color:var(--bg);padding:14px 14px 14px 22px;border-radius:999px}
-.cart strong{font-family:var(--display);font-size:1.15rem}
-.cart .btn{padding:12px 20px}
-.cart[data-empty="true"] .btn{opacity:.45;pointer-events:none}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:32px}
-.hours{list-style:none;padding:0;margin:0}
-.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
-footer{padding:32px 0 48px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
-@media (max-width:760px){
-  .hero,.menu,.info{grid-template-columns:1fr}
-  nav a{margin-left:14px}
-  .cup{min-height:200px}
-}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.work{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit}
+.work:hover{border-color:var(--blue)}
+.thumb{height:170px;padding:16px;display:flex;align-items:flex-end;font-weight:800;font-size:1.6rem;letter-spacing:-.03em;color:#fff}
+.work .b{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.work h3{margin:0;font-size:1.1rem}
+.work p{margin:0;color:var(--muted);font-size:.95rem}
+.work .go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--blue)}
+.t1{background:linear-gradient(135deg,#1D5C5F,#F4B73F)}
+.t2{background:linear-gradient(135deg,#1B1633,#E8452C)}
+.t3{background:linear-gradient(135deg,#14281F,#A85F1F)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.svc h3{margin:0 0 4px;font-size:1.15rem}
+.svc .price{font-weight:800;color:var(--blue);display:block;margin-bottom:10px}
+.svc p{margin:0;color:var(--muted);font-size:.95rem}
+.contact{text-align:center}
+.contact .sub{margin-left:auto;margin-right:auto}
+footer{padding:24px 0 48px;color:var(--muted);font-size:.92rem;text-align:center}
+@media (max-width:800px){.works,.services{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
-    <a class="logo" href="#atas"><span>Kopi</span>Pagi</a>
-    <nav><a href="#menu">Menu</a><a href="#kunjungi">Kunjungi kami</a></nav>
-  </header>
-
-  <main id="atas">
+  <header>Nama Kamu</header>
+  <main>
     <div class="hero">
-      <div>
-        <h1>Kopi enak untuk pagi yang buru-buru.</h1>
-        <p>Kopi Pagi menyeduh biji pilihan dari petani Jawa Barat dan Sumatra. Pilih menu, kirim pesananmu lewat WhatsApp, dan ambil saat sudah siap.</p>
-        <a class="btn sun" href="#menu">Lihat menu dan pesan</a>
-      </div>
-      <div class="cup" aria-hidden="true">
-        <span class="tag">Favorit minggu ini</span>
-        <b>Kopi Susu Aren</b>
-        <small>Espresso, susu segar, gula aren asli. Rp22.000</small>
-      </div>
+      <h1>Website untuk usaha kecil, jadi dalam hitungan hari.</h1>
+      <p>Saya membuat landing page dan toko online sederhana untuk kafe, toko, dan jasa lokal. Tampil rapi di HP, pelanggan bisa langsung memesan lewat WhatsApp.</p>
+      <a class="btn" href="#contoh">Lihat contoh karya</a>
     </div>
 
-    <section id="menu">
-      <h2>Menu dan pesan</h2>
-      <p class="sub">Atur jumlahnya, lalu tekan kirim. Pesananmu langsung tersusun di WhatsApp kami.</p>
-      <div class="menu" id="menuList"></div>
-      <div class="cart" id="cart" data-empty="true">
-        <div><strong id="total">Rp0</strong><br><small id="count">Belum ada pesanan</small></div>
-        <a class="btn sun" id="send" href="#menu" target="_blank" rel="noopener">Kirim ke WhatsApp</a>
+    <section id="contoh">
+      <h2>Contoh karya</h2>
+      <p class="sub">Tiga contoh untuk jenis usaha berbeda. Buka salah satu yang paling mirip dengan usahamu.</p>
+      <div class="works">
+        <a class="work" href="kafe/">
+          <div class="thumb t1">Kopi Pagi</div>
+          <div class="b"><h3>Kafe dan warung kopi</h3><p>Menu interaktif, pesanan tersusun otomatis di WhatsApp.</p><span class="go">Buka contoh</span></div>
+        </a>
+        <a class="work" href="pakaian/">
+          <div class="thumb t2">Kain Kita</div>
+          <div class="b"><h3>Toko pakaian</h3><p>Katalog produk dengan filter kategori dan pilihan ukuran.</p><span class="go">Buka contoh</span></div>
+        </a>
+        <a class="work" href="fotografi/">
+          <div class="thumb t3">Satu Frame</div>
+          <div class="b"><h3>Jasa fotografi</h3><p>Galeri, pilihan paket, dan pesan jadwal lewat WhatsApp.</p><span class="go">Buka contoh</span></div>
+        </a>
       </div>
     </section>
 
-    <section id="kunjungi">
-      <div class="info">
-        <div>
-          <h2>Jam buka</h2>
-          <ul class="hours">
-            <li><span>Senin–Jumat</span><span>07.00–21.00</span></li>
-            <li><span>Sabtu</span><span>08.00–22.00</span></li>
-            <li><span>Minggu</span><span>08.00–18.00</span></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Alamat</h2>
-          <p class="sub">Jl. Contoh Raya No. 12<br>Kota Contoh, Jawa Barat<br>Parkir motor tersedia, Wi-Fi gratis.</p>
-          <a class="btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">Tanya lewat WhatsApp</a>
-        </div>
+    <section>
+      <h2>Layanan</h2>
+      <p class="sub">Harga di bawah adalah perkiraan awal, final tergantung kebutuhan usahamu.</p>
+      <div class="services">
+        <div class="svc"><h3>Landing page</h3><span class="price">Mulai Rp500 ribu</span><p>Satu halaman, tombol WhatsApp, tampil rapi di HP. Termasuk 2 kali revisi.</p></div>
+        <div class="svc"><h3>Company profile</h3><span class="price">Mulai Rp1,5 juta</span><p>3 sampai 5 halaman: tentang, layanan, galeri, dan kontak.</p></div>
+        <div class="svc"><h3>Toko online sederhana</h3><span class="price">Mulai Rp2 juta</span><p>Katalog produk dengan pemesanan lewat WhatsApp.</p></div>
       </div>
+    </section>
+
+    <section class="contact">
+      <h2>Mau dibuatkan untuk usahamu?</h2>
+      <p class="sub">Ceritakan usahamu secara singkat, saya balas dengan penawaran dan perkiraan waktu pengerjaan.</p>
+      <a class="btn" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20dibuatkan%20website%20untuk%20usaha%20saya." target="_blank" rel="noopener">Chat lewat WhatsApp</a>
     </section>
   </main>
-
-  <footer>© 2026 Kopi Pagi. Halaman contoh untuk portofolio, nama dan alamat hanya fiktif.</footer>
+  <footer>© 2026 Nama Kamu</footer>
 </div>
-
-<script>
-(function(){
-  var PHONE="6281234567890";
-  var items=[
-    {n:"Kopi Susu Aren",d:"Espresso, susu, gula aren",p:22000},
-    {n:"Americano",d:"Espresso dengan air panas",p:18000},
-    {n:"Es Kopi Pandan",d:"Kopi dingin, sirup pandan",p:24000},
-    {n:"V60 Single Origin",d:"Seduh manual, biji pilihan",p:28000},
-    {n:"Teh Tarik",d:"Teh hitam dan susu",p:20000},
-    {n:"Roti Bakar Cokelat",d:"Cokelat leleh, mentega",p:16000},
-    {n:"Pisang Goreng Keju",d:"Renyah, keju parut",p:15000},
-    {n:"Air Mineral",d:"600 ml",p:6000}
-  ];
-  var qty=items.map(function(){return 0});
-  var rp=function(n){return "Rp"+n.toLocaleString("id-ID")};
-  var list=document.getElementById("menuList");
-
-  items.forEach(function(it,i){
-    var el=document.createElement("div");
-    el.className="item";
-    el.innerHTML='<div><h3></h3><p></p><span class="price"></span></div>'+
-      '<div class="qty"><button type="button" aria-label="Kurangi">−</button><output>0</output><button type="button" aria-label="Tambah">+</button></div>';
-    el.querySelector("h3").textContent=it.n;
-    el.querySelector("p").textContent=it.d;
-    el.querySelector(".price").textContent=rp(it.p);
-    var out=el.querySelector("output"),b=el.querySelectorAll("button");
-    el.querySelector("button[aria-label='Kurangi']").setAttribute("aria-label","Kurangi "+it.n);
-    el.querySelector("button[aria-label='Tambah']").setAttribute("aria-label","Tambah "+it.n);
-    b[0].onclick=function(){if(qty[i]>0){qty[i]--;out.textContent=qty[i];update()}};
-    b[1].onclick=function(){qty[i]++;out.textContent=qty[i];update()};
-    list.appendChild(el);
-  });
-
-  function update(){
-    var total=0,count=0,lines=[];
-    items.forEach(function(it,i){
-      if(qty[i]>0){total+=qty[i]*it.p;count+=qty[i];lines.push("- "+qty[i]+"x "+it.n+" ("+rp(qty[i]*it.p)+")")}
-    });
-    var cart=document.getElementById("cart");
-    cart.dataset.empty=count===0;
-    document.getElementById("total").textContent=rp(total);
-    document.getElementById("count").textContent=count?count+" item":"Belum ada pesanan";
-    var msg="Halo Kopi Pagi, saya mau pesan:\n"+lines.join("\n")+"\n\nTotal: "+rp(total)+"\nNama:\nAmbil jam:";
-    document.getElementById("send").href=count?"https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg):"#menu";
-  }
-})();
-</script>
 </body>
 </html>
