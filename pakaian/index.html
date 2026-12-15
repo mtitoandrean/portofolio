@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kain Kita – Pakaian harian, dibuat lokal</title>
+<meta name="claude:search" content="Contoh landing page toko pakaian fiktif bernama Kain Kita. Pengunjung memfilter produk berdasarkan kategori, memilih ukuran, lalu memesan lewat WhatsApp. Gaya berani dengan warna ungu tua dan merah tomat, cocok sebagai template toko fashion UMKM.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#F1EFFA; --surface:#FFFFFF; --ink:#1B1633; --muted:#5C5878; --line:#D6D2EA;
+  --hot:#E8452C; --hot-ink:#FFFFFF; --band:#1B1633; --band-ink:#F1EFFA;
+  --display:"Syne","Arial Black",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#15112B; --surface:#201A3D; --ink:#F1EFFA; --muted:#A9A4C8; --line:#352E5C;
+    --hot:#FF6B52; --hot-ink:#2A0A03; --band:#F1EFFA; --band-ink:#15112B; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15112B; --surface:#201A3D; --ink:#F1EFFA; --muted:#A9A4C8; --line:#352E5C;
+  --hot:#FF6B52; --hot-ink:#2A0A03; --band:#F1EFFA; --band-ink:#15112B; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.03em;text-decoration:none;color:inherit}
+.logo i{font-style:normal;color:var(--hot)}
+header a.link{color:var(--muted);text-decoration:none;font-weight:500}
+.hero{padding:40px 0 56px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,9vw,6.4rem);line-height:.95;letter-spacing:-.04em;margin:0 0 24px;max-width:13ch}
+.hero p{max-width:48ch;color:var(--muted);font-size:1.1rem;margin:0 0 28px}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 1rem var(--body);padding:14px 26px;border-radius:10px;background:var(--hot);color:var(--hot-ink);text-decoration:none}
+.btn:hover{filter:brightness(1.07)}
+.band{background:var(--band);color:var(--band-ink);padding:14px 0;font-family:var(--display);font-weight:700;font-size:1.1rem;overflow:hidden}
+.band .wrap{display:flex;gap:28px;flex-wrap:wrap;justify-content:space-between}
+section{padding:56px 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.03em;line-height:1.05;margin:0 0 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{font:500 .95rem var(--body);padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.swatch{aspect-ratio:4/5;display:flex;align-items:flex-end;padding:14px;font-family:var(--display);font-weight:800;font-size:2.4rem;letter-spacing:-.04em;color:rgba(255,255,255,.92)}
+.card .body{padding:14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{margin:0;font-size:1rem;font-weight:600}
+.price{font-weight:600}
+.sizes{display:flex;gap:6px}
+.sizes button{flex:1;padding:7px 0;border-radius:8px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 .9rem var(--body);cursor:pointer}
+.sizes button[aria-pressed="true"]{background:var(--hot);border-color:var(--hot);color:var(--hot-ink)}
+.card .btn{margin-top:auto;text-align:center;padding:11px;font-size:.95rem}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.info p{margin:0;color:var(--muted)}
+.info h3{font-family:var(--display);margin:0 0 6px;font-size:1.2rem}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:.92rem}
+@media (max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="logo" href="#atas">Kain<i>Kita</i></a><a class="link" href="#koleksi">Koleksi</a></header>
+  <main id="atas">
+    <div class="hero">
+      <h1>Pakaian harian, jahitan lokal.</h1>
+      <p>Bahan adem, potongan santai, harga masuk akal. Dibuat dalam jumlah kecil oleh penjahit rekanan kami, jadi tidak banyak yang kembaran.</p>
+      <a class="btn" href="#koleksi">Lihat koleksi</a>
+    </div>
+  </main>
+</div>
+<div class="band"><div class="wrap"><span>Stok terbatas</span><span>Kirim ke seluruh Indonesia</span><span>Tukar ukuran gratis</span></div></div>
+<div class="wrap">
+  <section id="koleksi">
+    <h2>Koleksi terbaru</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter kategori"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section>
+    <div class="info">
+      <div><h3>Cara pesan</h3><p>Pilih ukuran, tekan Pesan, lalu kirim pesan yang sudah terisi ke WhatsApp kami.</p></div>
+      <div><h3>Pembayaran</h3><p>Transfer bank atau e-wallet. Pesanan dikirim 1–2 hari kerja setelah pembayaran.</p></div>
+      <div><h3>Tukar ukuran</h3><p>Kurang pas? Kirim pesan dalam 7 hari, kami bantu tukar tanpa biaya tambahan.</p></div>
+    </div>
+  </section>
+  <footer>© 2026 Kain Kita. Halaman contoh untuk portofolio, nama toko dan produk hanya fiktif.</footer>
+</div>
+<script>
+(function(){
+  var PHONE="6281234567890";
+  var P=[
+    {n:"Kemeja Linen Polos",c:"Atasan",p:189000,k:"#3C4FB8"},
+    {n:"Kaos Oversize Katun",c:"Atasan",p:99000,k:"#E8452C"},
+    {n:"Blus Kerut Lengan",c:"Atasan",p:149000,k:"#2F8F7A"},
+    {n:"Celana Kulot Crinkle",c:"Bawahan",p:159000,k:"#7B4FB8"},
+    {n:"Rok Plisket Midi",c:"Bawahan",p:139000,k:"#C2417A"},
+    {n:"Celana Chino Slim",c:"Bawahan",p:179000,k:"#8A6B2F"},
+    {n:"Cardigan Rajut Tipis",c:"Outer",p:219000,k:"#D1642B"},
+    {n:"Jaket Coach Ringan",c:"Outer",p:249000,k:"#27506B"}
+  ];
+  var cats=["Semua","Atasan","Bawahan","Outer"],cur="Semua";
+  var rp=function(n){return "Rp"+n.toLocaleString("id-ID")};
+  var f=document.getElementById("filters"),g=document.getElementById("grid");
+  var size=P.map(function(){return "M"});
+
+  cats.forEach(function(c){
+    var b=document.createElement("button");
+    b.type="button";b.textContent=c;b.setAttribute("aria-pressed",c===cur);
+    b.onclick=function(){cur=c;[].forEach.call(f.children,function(x){x.setAttribute("aria-pressed",x===b)});draw()};
+    f.appendChild(b);
+  });
+
+  function link(i){
+    var m="Halo Kain Kita, saya mau pesan "+P[i].n+" ukuran "+size[i]+" ("+rp(P[i].p)+").\nNama:\nAlamat kirim:";
+    return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(m);
+  }
+  function draw(){
+    g.innerHTML="";
+    P.forEach(function(it,i){
+      if(cur!=="Semua"&&it.c!==cur)return;
+      var el=document.createElement("article");el.className="card";
+      el.innerHTML='<div class="swatch"></div><div class="body"><h3></h3><span class="price"></span><div class="sizes" role="group"></div><a class="btn" target="_blank" rel="noopener">Pesan</a></div>';
+      var sw=el.querySelector(".swatch");sw.style.background=it.k;sw.textContent=it.n.charAt(0);
+      el.querySelector("h3").textContent=it.n;
+      el.querySelector(".price").textContent=rp(it.p);
+      var a=el.querySelector("a");a.href=link(i);
+      var sz=el.querySelector(".sizes");sz.setAttribute("aria-label","Ukuran "+it.n);
+      ["S","M","L","XL"].forEach(function(s){
+        var b=document.createElement("button");b.type="button";b.textContent=s;b.setAttribute("aria-pressed",s===size[i]);
+        b.onclick=function(){size[i]=s;[].forEach.call(sz.children,function(x){x.setAttribute("aria-pressed",x===b)});a.href=link(i)};
+        sz.appendChild(b);
+      });
+      g.appendChild(el);
+    });
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
