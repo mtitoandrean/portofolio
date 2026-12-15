@@ -3,110 +3,181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nama Kamu – Pembuat website untuk usaha kecil</title>
-<meta name="claude:search" content="Halaman portofolio seorang pembuat website freelance untuk UMKM. Berisi tiga contoh landing page (kafe, toko pakaian, jasa fotografi), daftar layanan, dan tombol WhatsApp untuk konsultasi. Tampilan bersih dengan aksen biru.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap">
+<title>Nama Kamu – Website rapi untuk usaha kecil</title>
+<meta name="claude:search" content="Halaman portofolio berwarna cerah seorang pembuat website freelance di bidang IT untuk usaha kecil. Berisi tiga contoh website (kafe, toko pakaian, fotografi) dalam kartu berwarna, cara kerja tiga langkah, tiga paket harga, dan tombol WhatsApp. Dominan hijau jade dengan aksen kuning dan koral.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap">
 <style>
 :root{
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#EFF1F6; --surface:#FFFFFF; --ink:#121826; --muted:#586179; --line:#D3D8E4;
-  --blue:#2B4EFF; --blue-ink:#FFFFFF;
-  --font:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --bg:#F6F8FB; --surface:#FFFFFF; --ink:#0E1A22; --muted:#56646F; --line:#DFE5EC;
+  --jade:#0A7C66; --jade-deep:#08574A; --sun:#FFC83D; --sun-ink:#2B2000; --coral:#FF6B4A;
+  --t1:#FFF1C7; --t2:#FFE0D8; --t3:#D9EEFF; --on-t:#0E1A22;
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#10131C; --surface:#1A1F2E; --ink:#EAEEF8; --muted:#9AA3BA; --line:#2C3348;
-    --blue:#7C95FF; --blue-ink:#0A1033; color-scheme:dark;
+    --bg:#0C1318; --surface:#131D24; --ink:#EAF1F6; --muted:#97A7B3; --line:#233039;
+    --jade:#2FBFA0; --jade-deep:#0B3F37; --t1:#3A3110; --t2:#3C2019; --t3:#12303F; --on-t:#EAF1F6; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#10131C; --surface:#1A1F2E; --ink:#EAEEF8; --muted:#9AA3BA; --line:#2C3348;
-  --blue:#7C95FF; --blue-ink:#0A1033; color-scheme:dark;
+  --bg:#0C1318; --surface:#131D24; --ink:#EAF1F6; --muted:#97A7B3; --line:#233039;
+  --jade:#2FBFA0; --jade-deep:#0B3F37; --t1:#3A3110; --t2:#3C2019; --t3:#12303F; --on-t:#EAF1F6; color-scheme:dark;
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-header{padding:22px 0;font-weight:800;letter-spacing:-.02em;font-size:1.15rem}
-.hero{padding:48px 0 56px}
-h1{font-weight:800;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.04em;margin:0 0 20px;max-width:15ch}
-.hero p{max-width:50ch;color:var(--muted);font-size:1.1rem;margin:0 0 28px}
-.btn{display:inline-block;font:600 1rem var(--font);padding:14px 26px;border-radius:12px;background:var(--blue);color:var(--blue-ink);text-decoration:none}
-.btn:hover{filter:brightness(1.08)}
-section{padding:52px 0;border-top:1px solid var(--line)}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:800;letter-spacing:-.02em}
+header a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}
+.btn{display:inline-block;font:700 1rem var(--font);padding:14px 26px;border-radius:999px;background:var(--sun);color:var(--sun-ink);text-decoration:none}
+.btn:hover{filter:brightness(1.06)}
+.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.btn.jade{background:var(--jade);color:#fff}
+.hero{background:linear-gradient(135deg,var(--jade) 0%,var(--jade-deep) 100%);color:#fff;border-radius:32px;padding:56px 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;overflow:hidden}
+h1{font-weight:800;font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.03;letter-spacing:-.04em;margin:0 0 18px}
+.hero p{margin:0 0 28px;max-width:44ch;font-size:1.1rem;color:rgba(255,255,255,.88)}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.tags{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.tags span{font-weight:800;font-size:1.15rem;padding:12px 22px;border-radius:999px;color:#1a1a1a}
+.tags span:nth-child(1){background:var(--sun);transform:rotate(-4deg)}
+.tags span:nth-child(2){background:var(--coral);color:#fff;transform:rotate(3deg) translateX(28px)}
+.tags span:nth-child(3){background:#BFE6FF;transform:rotate(-2deg) translateX(6px)}
+section{padding:60px 0 8px}
 h2{font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 8px}
 .sub{color:var(--muted);margin:0 0 28px;max-width:52ch}
-.works{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.work{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit}
-.work:hover{border-color:var(--blue)}
-.thumb{height:170px;padding:16px;display:flex;align-items:flex-end;font-weight:800;font-size:1.6rem;letter-spacing:-.03em;color:#fff}
-.work .b{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.work h3{margin:0;font-size:1.1rem}
-.work p{margin:0;color:var(--muted);font-size:.95rem}
-.work .go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--blue)}
-.t1{background:linear-gradient(135deg,#1D5C5F,#F4B73F)}
-.t2{background:linear-gradient(135deg,#1B1633,#E8452C)}
-.t3{background:linear-gradient(135deg,#14281F,#A85F1F)}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.svc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
-.svc h3{margin:0 0 4px;font-size:1.15rem}
-.svc .price{font-weight:800;color:var(--blue);display:block;margin-bottom:10px}
-.svc p{margin:0;color:var(--muted);font-size:.95rem}
-.contact{text-align:center}
-.contact .sub{margin-left:auto;margin-right:auto}
-footer{padding:24px 0 48px;color:var(--muted);font-size:.92rem;text-align:center}
-@media (max-width:800px){.works,.services{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.work{border-radius:24px;padding:24px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff}
+.work:hover{filter:brightness(1.08)}
+.work h3{margin:0 0 6px;font-size:1.7rem;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.work p{margin:0;opacity:.9;font-size:.96rem}
+.work .pill{align-self:flex-start;margin-top:20px;background:#fff;color:#111;font-weight:700;font-size:.92rem;padding:8px 18px;border-radius:999px}
+.c1{background:#1D5C5F}.c1 h3{color:#FFC83D}
+.c2{background:#2A2150}.c2 h3{color:#FF7E5F}
+.c3{background:#1F4A36}.c3 h3{color:#F0A862}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{border-radius:24px;padding:24px;color:var(--on-t)}
+.step:nth-child(1){background:var(--t1)}.step:nth-child(2){background:var(--t2)}.step:nth-child(3){background:var(--t3)}
+.step b{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:1.1rem;margin-bottom:14px}
+.step h3{margin:0 0 4px;font-size:1.15rem}
+.step p{margin:0;font-size:.97rem;opacity:.85}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.price{background:var(--surface);border:1.5px solid var(--line);border-radius:24px;padding:26px}
+.price.pop{background:var(--jade);border-color:var(--jade);color:#fff}
+.price h3{margin:0 0 2px;font-size:1.15rem}
+.price .amt{display:block;font-weight:800;font-size:1.7rem;letter-spacing:-.03em;margin:6px 0 10px}
+.price p{margin:0;font-size:.95rem;color:var(--muted)}
+.price.pop p{color:rgba(255,255,255,.88)}
+.badge{display:inline-block;background:var(--sun);color:var(--sun-ink);font-weight:700;font-size:.8rem;padding:3px 12px;border-radius:999px;margin-bottom:8px}
+.faq{max-width:760px}
+.faq details{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;margin-bottom:10px}
+.faq details[open]{border-color:var(--jade)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;font-weight:500;color:var(--jade);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 22px 20px;color:var(--muted)}
+.about-box{display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:center;background:var(--surface);border:1.5px solid var(--line);border-radius:28px;padding:28px}
+.avatar{position:relative;width:180px;height:180px;border-radius:24px;overflow:hidden;background:var(--jade);color:#fff;display:grid;place-items:center;font-weight:800;font-size:2.6rem;letter-spacing:-.03em}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about-box h2{margin-bottom:10px}
+.about-box p{margin:0;color:var(--muted);max-width:52ch}
+.cta{margin:64px 0 24px;background:var(--sun);color:var(--sun-ink);border-radius:32px;padding:48px 36px;text-align:center}
+.cta h2{margin-bottom:10px}
+.cta p{margin:0 auto 24px;max-width:46ch}
+.cta .btn{background:var(--ink);color:var(--bg)}
+footer{padding:12px 0 48px;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:800px){
+  .hero{grid-template-columns:1fr;padding:40px 24px}
+  .tags{flex-direction:row;flex-wrap:wrap}
+  .tags span{transform:none!important}
+  .works,.steps,.prices{grid-template-columns:1fr}
+  .work{min-height:200px}
+  .about-box{grid-template-columns:1fr;padding:24px;gap:20px}
+  .avatar{width:120px;height:120px;border-radius:20px;font-size:2rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.faq summary::after{transition:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>Nama Kamu</header>
+  <header><span>Nama Kamu</span><a href="#kontak">Hubungi saya</a></header>
   <main>
     <div class="hero">
-      <h1>Website untuk usaha kecil, jadi dalam hitungan hari.</h1>
-      <p>Saya membuat landing page dan toko online sederhana untuk kafe, toko, dan jasa lokal. Tampil rapi di HP, pelanggan bisa langsung memesan lewat WhatsApp.</p>
-      <a class="btn" href="#contoh">Lihat contoh karya</a>
+      <div>
+        <h1>Website rapi untuk usahamu, tanpa ribet.</h1>
+        <p>Saya membuat website sederhana untuk usaha kecil. Tampil bagus di HP, mudah dipahami pelanggan, dan mereka bisa langsung memesan lewat WhatsApp.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20dibuatkan%20website%20untuk%20usaha%20saya." target="_blank" rel="noopener">Chat lewat WhatsApp</a>
+          <a class="btn line" href="#contoh">Lihat contoh</a>
+        </div>
+      </div>
+      <div class="tags" aria-hidden="true"><span>Kafe</span><span>Toko online</span><span>Fotografi</span></div>
     </div>
 
     <section id="contoh">
-      <h2>Contoh karya</h2>
-      <p class="sub">Tiga contoh untuk jenis usaha berbeda. Buka salah satu yang paling mirip dengan usahamu.</p>
+      <h2>Contoh website</h2>
+      <p class="sub">Tiga contoh untuk jenis usaha berbeda. Buka dan coba langsung dari HP-mu.</p>
       <div class="works">
-        <a class="work" href="kafe/">
-          <div class="thumb t1">Kopi Pagi</div>
-          <div class="b"><h3>Kafe dan warung kopi</h3><p>Menu interaktif, pesanan tersusun otomatis di WhatsApp.</p><span class="go">Buka contoh</span></div>
-        </a>
-        <a class="work" href="pakaian/">
-          <div class="thumb t2">Kain Kita</div>
-          <div class="b"><h3>Toko pakaian</h3><p>Katalog produk dengan filter kategori dan pilihan ukuran.</p><span class="go">Buka contoh</span></div>
-        </a>
-        <a class="work" href="fotografi/">
-          <div class="thumb t3">Satu Frame</div>
-          <div class="b"><h3>Jasa fotografi</h3><p>Galeri, pilihan paket, dan pesan jadwal lewat WhatsApp.</p><span class="go">Buka contoh</span></div>
-        </a>
+        <a class="work c1" href="kafe/"><div><h3>Kopi Pagi</h3><p>Kafe dengan menu interaktif dan pesanan lewat WhatsApp.</p></div><span class="pill">Buka contoh</span></a>
+        <a class="work c2" href="pakaian/"><div><h3>Kain Kita</h3><p>Toko pakaian dengan filter kategori dan pilihan ukuran.</p></div><span class="pill">Buka contoh</span></a>
+        <a class="work c3" href="fotografi/"><div><h3>Satu Frame Studio</h3><p>Jasa fotografi dengan galeri, paket, dan pesan jadwal.</p></div><span class="pill">Buka contoh</span></a>
       </div>
     </section>
 
     <section>
-      <h2>Layanan</h2>
-      <p class="sub">Harga di bawah adalah perkiraan awal, final tergantung kebutuhan usahamu.</p>
-      <div class="services">
-        <div class="svc"><h3>Landing page</h3><span class="price">Mulai Rp500 ribu</span><p>Satu halaman, tombol WhatsApp, tampil rapi di HP. Termasuk 2 kali revisi.</p></div>
-        <div class="svc"><h3>Company profile</h3><span class="price">Mulai Rp1,5 juta</span><p>3 sampai 5 halaman: tentang, layanan, galeri, dan kontak.</p></div>
-        <div class="svc"><h3>Toko online sederhana</h3><span class="price">Mulai Rp2 juta</span><p>Katalog produk dengan pemesanan lewat WhatsApp.</p></div>
+      <h2>Cara kerjanya</h2>
+      <p class="sub">Tiga langkah, tanpa urusan teknis di pihakmu.</p>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Ceritakan usahamu</h3><p>Kirim logo, foto, dan daftar produk atau layanan lewat WhatsApp.</p></div>
+        <div class="step"><b>2</b><h3>Saya buatkan</h3><p>Kamu terima contoh tampilan dalam beberapa hari, lalu bisa minta revisi.</p></div>
+        <div class="step"><b>3</b><h3>Website tayang</h3><p>Saya bantu pasang online, dan websitemu siap dibagikan.</p></div>
       </div>
     </section>
 
-    <section class="contact">
-      <h2>Mau dibuatkan untuk usahamu?</h2>
-      <p class="sub">Ceritakan usahamu secara singkat, saya balas dengan penawaran dan perkiraan waktu pengerjaan.</p>
-      <a class="btn" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20dibuatkan%20website%20untuk%20usaha%20saya." target="_blank" rel="noopener">Chat lewat WhatsApp</a>
+    <section>
+      <h2>Harga</h2>
+      <p class="sub">Harga awal, final tergantung kebutuhanmu. Sudah termasuk 2 kali revisi.</p>
+      <div class="prices">
+        <div class="price"><h3>Landing page</h3><span class="amt">Rp500 rb</span><p>Satu halaman dengan tombol WhatsApp. Cocok untuk usaha yang baru mulai.</p></div>
+        <div class="price pop"><span class="badge">Paling sering dipilih</span><h3>Company profile</h3><span class="amt">Rp1,5 jt</span><p>3 sampai 5 halaman: tentang, layanan, galeri, dan kontak.</p></div>
+        <div class="price"><h3>Toko online sederhana</h3><span class="amt">Rp2 jt</span><p>Katalog produk dengan pemesanan lewat WhatsApp.</p></div>
+      </div>
     </section>
+
+    <section>
+      <h2>Pertanyaan yang sering ditanyakan</h2>
+      <p class="sub">Belum menemukan jawabannya? Tanyakan langsung lewat WhatsApp.</p>
+      <div class="faq">
+        <details><summary>Berapa lama pengerjaannya?</summary><p>Landing page biasanya selesai dalam 2 sampai 4 hari kerja setelah bahan lengkap. Website dengan beberapa halaman atau toko online butuh sekitar 1 sampai 2 minggu.</p></details>
+        <details><summary>Apa saja yang perlu saya siapkan?</summary><p>Logo (kalau ada), foto usaha atau produk, daftar produk atau layanan beserta harganya, nomor WhatsApp, serta alamat dan jam buka. Kalau belum lengkap, kita atur bersama.</p></details>
+        <details><summary>Domain dan hosting bagaimana?</summary><p>Saya bantu memilih dan memasangnya. Biaya domain dibayar langsung ke penyedia domain atas namamu, supaya kamu pemilik penuhnya. Website sederhana bisa tayang tanpa biaya hosting bulanan.</p></details>
+        <details><summary>Bagaimana sistem pembayarannya?</summary><p>DP 50% di awal sebelum pengerjaan dimulai, dan sisanya dibayar setelah website selesai dan kamu setuju dengan hasilnya.</p></details>
+        <details><summary>Kalau mau ada perubahan, bagaimana?</summary><p>Setiap paket sudah termasuk 2 kali revisi selama pengerjaan. Setelah website tayang, kamu bisa minta ubah menu, harga, atau foto kapan saja. Perubahan kecil bisa dibicarakan lewat WhatsApp.</p></details>
+      </div>
+    </section>
+
+    <section>
+      <div class="about-box">
+        <!-- FOTO: unggah foto ke repositori dengan nama foto.jpg. Kalau belum ada, yang tampil huruf inisial di bawah (ganti NK dengan inisialmu). -->
+        <div class="avatar"><span>NK</span><img src="foto.jpg" alt="Foto Nama Kamu" onerror="this.remove()"></div>
+        <div>
+          <h2>Halo, saya Nama Kamu</h2>
+          <!-- TEKS: ganti dengan 2-3 kalimat tentang dirimu -->
+          <p>Saya bekerja di bidang IT dan membuat website di luar jam kerja. Saya suka membantu usaha kecil supaya lebih mudah ditemukan dan dipesan pelanggannya. Kirim pesan saja, biasanya saya balas di hari yang sama.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta" id="kontak">
+      <h2>Punya usaha yang belum punya website?</h2>
+      <p>Ceritakan singkat usahamu, saya balas dengan penawaran dan perkiraan waktu pengerjaan.</p>
+      <a class="btn" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20dibuatkan%20website%20untuk%20usaha%20saya." target="_blank" rel="noopener">Chat lewat WhatsApp</a>
+    </div>
   </main>
   <footer>© 2026 Nama Kamu</footer>
 </div>
